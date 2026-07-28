@@ -1,7 +1,7 @@
 /**
  * OLAG SHS Exam Portal Scraper
  * Version: 1.0.0
- * Publisher: Kwabena Osei-Nketiah (osei.nket)
+ * Publisher: Kon Microsystems
  * Known Issues: Class Position and Aggregate metadata WILL fail.Dont stress me.
  */
 
